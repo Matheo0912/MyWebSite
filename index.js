@@ -93,18 +93,18 @@ if (number1 > number2) {
     alert(`${number2} er lik ${number1}`)
 }
 
-let number4 =Number(prompt("skriv number 4"))
-let number5 =Number(prompt("skriv number 5"))
-let number6 =Number(prompt("skriv number 6"))
+// let number4 =Number(prompt("skriv number 4"))
+// let number5 =Number(prompt("skriv number 5"))
+// let number6 =Number(prompt("skriv number 6"))
 
 // if (number4 > number5 && number4 < number6) {
 //     alert("Number4 er størst")
 // } else if (number5 > number4 && number5 < number6) {
 //     alert("Number5 er størst")
-// // } else if (number6 > number4 && number6 < number4) {
+// } else if (number6 > number4 && number6 < number4) {
 //     alert("Number6 er størst")
-// // } else if (number6 = number4 && number5 = number6) {
-// //     alert("Number6 er størst")
+// } else if (number6 = number4 && number5 = number6) {
+//     alert("tallene er like")}
 
 
 // var tally = 3;
